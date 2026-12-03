@@ -15,7 +15,7 @@
         <img src="images/Miku_16th_birthday.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>From "Character Vocal Series 01: Hatsune Miku" comes a scale figure of Hatsune Miku based 
             on her 16th birthday illustration created by Rella! The "Wing of Form" and "Wing of Sound" 

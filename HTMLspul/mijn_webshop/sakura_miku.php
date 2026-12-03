@@ -15,7 +15,7 @@
         <img src="images/Sakura Miku.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>From the fourth round of the Hatsune Miku x GSC Illustration Contest comes a 1/7 scale 
             figure of Sakura Miku in her official outfit, based on the illustration by fusuma. 

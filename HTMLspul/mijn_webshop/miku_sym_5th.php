@@ -15,7 +15,7 @@
         <img src="images/Miku_symphony_5th_anniversary.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>From "Character Vocal Series 01: Hatsune Miku" comes a scale figure of Hatsune Miku from 
             the main visual illustration of the full orchestra concert "Hatsune Miku Symphony 2020 

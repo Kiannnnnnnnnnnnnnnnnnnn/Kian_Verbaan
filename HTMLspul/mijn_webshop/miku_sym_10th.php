@@ -15,7 +15,7 @@
         <img src="images/Miku_symphony_10th_anniversary.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>From "Character Vocal Series 01: Hatsune Miku" comes a 1/7 scale figure based on the 
             Hatsune Miku Symphony 2025 Yokohama & Kobe Concert key visual illustration. The majestic 

@@ -15,7 +15,7 @@
         <img src="images/Miku_Shimian_Maifu.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>From "Character Vocal Series 01: Hatsune Miku" comes a scale figure of Hatsune Miku 
             with a traditional Chinese instrument, the pipa. The figure faithfully reproduces the 

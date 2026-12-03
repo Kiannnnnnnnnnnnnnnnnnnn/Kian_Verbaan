@@ -15,7 +15,7 @@
         <img src="images/Miku_15th_anniversary.png" alt="Fjords" style="width:50%;" height="50%">
 
     <div class = "right-text">
-        <button class = "back-button" onclick="window.location.href='webshop.html'">Back</button>
+        <button class = "back-button" onclick="window.location.href='index.php'">Back</button>
         <br>
         <p>Hatsune Miku appears in a brand new strawberry motif outfit for her 15th anniversary on 
             the 31st of August, 2022! The 15th Anniversary Figure Project illustration by En Morikura 
