@@ -1,36 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-    <?php include "includes/header.php"; ?>
-</head>
-<body>
-
-<?php
-$winkelnaam = "SneakerSpot";
-$aantalSneakers = 6;
-?>
-<h1><?php echo $winkelnaam; ?></h1>
-<p>We hebben <?php echo $aantalSneakers; ?> sneakers in de winkel.</p>
-
-    <center>
-        <h1>MIKU WINKEL</h1>
-    </center>
-    <br>
-    <br>
-    <br>
-
-    <div id="header">
-    <h1>Hatsune Miku</h1>
-    <ul id="menu">
-        <li><a href="">FAQ</a></li>
-        <li><a href="#">Over ons</a></li>
-        <li><a href="#">Contact</a></li>
-    </ul>
-    </div>
+<?php include "includes/header.php"; ?>
     <div class = "row">
     <?php foreach ($producten as $product) { ?>
         <div class="item">
@@ -80,5 +48,6 @@ $aantalSneakers = 6;
 
 <footer>
     <div id="footer">&copy; <?php echo date("Y"); ?> Miku Winkel. All rights reserved.</div>
+
 </footer>
 </html>
