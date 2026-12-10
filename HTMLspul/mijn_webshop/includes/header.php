@@ -18,8 +18,7 @@
     <div id="header">
     <h1>Hatsune Miku</h1>
     <ul id="menu">
-        <li><a href="">FAQ</a></li>
-        <li><a href="#">Over ons</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="FAQ.php">FAQ</a></li>
+        <li><a href="overons.php">Over ons</a></li>
     </ul>
     </div>

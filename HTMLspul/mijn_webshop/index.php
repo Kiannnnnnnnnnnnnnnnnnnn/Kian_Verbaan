@@ -1,48 +1,23 @@
+<?php
+include "includes/db.php";
+// Haal alle producten uit de database
+$producten = $pdo->query("SELECT * FROM producten")->fetchAll();
+?>
 <?php include "includes/header.php"; ?>
-    <div class = "row">
+
+    <div class = "producten">
     <?php foreach ($producten as $product) { ?>
         <div class="item">
             <img src="images/<?php echo $product['afbeelding']; ?>" alt="<?php echo $product['naam']; ?>">
             <h3><?php echo $product['naam']; ?></h3>
-            <p class="prijs">&euro; <?php echo $product['prijs']; ?></p>
+            <p class="prijs">&euro; <?php echo number_format($product['prijs'], 2, ',', '.'); ?></p>
             <a href="detail.php?id=<?php echo $product['id']; ?>" class="knop">Bekijk</a>
-
         </div>
+    </div>
     <?php } ?>
         </div>
     </div>
     <br>
-    <br>
-    <br>
-    <div class = "row2">
-        <div class = "item">
-            <a href= "miku_Maifu.php">
-                <img class = "maifu" src="images/Miku_Shimian_Maifu.png" alt="Fjords">
-            </a>
-            <p>Hatsune Miku Shimian Maifu Figure</p>
-            <div class = "Price">
-                <p>Price: € 209,99</p>
-            </div>
-        </div>
-        <div class = "item">
-            <a href= "miku_sym_5th.php">
-                <img class = "symphony5th" src="images/Miku_symphony_5th_anniversary.png" alt="Fjords">
-            </a>
-            <p>Hatsune Miku Symphony 5th Anniversary Figure</p>
-            <div class = "Price">
-                <p>Price: € 199,99</p>
-            </div>
-        </div>
-        <div class = "item">
-            <a href= "miku_sym_10th.php">
-                <img class = "symphony10th" src="images/Miku_symphony_10th_anniversary.png" alt="Fjords">
-            </a>
-            <p>Hatsune Miku Symphony 10th Anniversary Figure</p>
-            <div class = "Price">
-                <p>Price: € 309,99</p>
-            </div>
-        </div> 
-    </div>
     <br>
 </body>
 
